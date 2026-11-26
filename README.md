@@ -4,7 +4,7 @@
 
 ## Live site
 
-**https://idanhaitner.github.io/ItinerarySeoulJapan/**
+**https://idanhaitner.github.io/TripWithAnna/**
 
 ## מה יש באתר
 
