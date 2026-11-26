@@ -5,7 +5,7 @@ alwaysApply: true
 
 # Google Sheets collab → website sync
 
-Planning source of truth: the shared **Google Sheet** (Idan + boyfriend). Website still builds from `scripts/build_data.py`, but Sheet edits come first.
+Planning source of truth: the shared **Google Sheet** (Kapzan family). Website still builds from `scripts/build_data.py`, but Sheet edits come first.
 
 ## Config / files
 

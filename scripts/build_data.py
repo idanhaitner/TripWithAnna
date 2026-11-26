@@ -1204,7 +1204,7 @@ DAYS = [
 
 TRIP = {
     "title": "Korea + Japan 2026",
-    "subtitle": "Idan & Shahar itinerary",
+    "subtitle": "Kapzan family itinerary",
     "dates": "August 26 – September 26, 2026",
     "route": ["Seoul", "Tokyo", "Kawaguchiko", "Hakone", "Kyoto", "Osaka", "Tokyo"],
     "flights": [

@@ -1,7 +1,7 @@
 /* Auto-generated trip data — Seoul + Japan detailed timelines */
 window.TRIP = {
   "title": "Korea + Japan 2026",
-  "subtitle": "Idan & Shahar itinerary",
+  "subtitle": "Kapzan family itinerary",
   "dates": "August 26 – September 26, 2026",
   "route": [
     "Seoul",

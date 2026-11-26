@@ -1,6 +1,6 @@
 # Collaborative itinerary (Google Sheets)
 
-Shared Hebrew workbook for Idan + Shahar. This is the collaborative planning
+Shared Hebrew workbook for the Kapzan family. This is the collaborative planning
 source of truth; the deployed site is generated from the synchronized builder.
 
 **Live Sheet:** see `config.json` → `googleSheetsUrl`
